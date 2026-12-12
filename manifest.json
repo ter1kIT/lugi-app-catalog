@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "generatedAt": "2026-12-12T06:24:15.423Z",
+ "feedDate": "2026-12-07 09:00",
+ "counts": {
+  "offers": 4485,
+  "categories": 237,
+  "withPhoto": 4484,
+  "withoutPhoto": 1,
+  "photosFromSite": 1324,
+  "specsTotal": 40672,
+  "specsOther": 7588,
+  "withDescSpecs": 4025,
+  "zeroPrice": 0,
+  "noCategory": 0,
+  "noName": 0,
+  "orphanCategories": 2
+ },
+ "gone": 0,
+ "files": {
+  "meta": {
+   "path": "meta-88ed66c5ab80.json",
+   "sha256": "88ed66c5ab80e5e03668d1baf849744a437ffd8db3fb9c06875e4318a606bb65",
+   "bytes": 18310,
+   "lines": 1
+  },
+  "catalog": {
+   "path": "catalog-9f8ef3033523.ndjson.gz",
+   "sha256": "df0d07951d7eee1f5fcbb3e4bb45fbec448dee3be4c7c802660506b61835c9ca",
+   "bytes": 331734,
+   "lines": 4485
+  },
+  "details": {
+   "path": "details-f6e093f2e424.ndjson.gz",
+   "sha256": "a812e8a4d8c985db12d74d3efedfbd77bee545d04bacba03c35c82f2362d8358",
+   "bytes": 1275206,
+   "lines": 4485
+  },
+  "stock": {
+   "path": "stock-786d7ec26adf.ndjson.gz",
+   "sha256": "2647c0b622312ae3e62364a32b30a61c912aa1d845db7716ba52d15fc9cea900",
+   "bytes": 30849,
+   "lines": 4485
+  }
+ }
+}
